@@ -1,0 +1,626 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    background-color: #ffffff;
+    min-height: 156px;
+    padding: 15px 0;
+}
+
+
+.logo {
+    width: 440px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 45px;
+    width: 100%;
+}
+
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    column-gap: 25px;
+    row-gap: 0px;
+    max-width: 850px;
+}
+
+.nav-link {
+    color: #252525;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+    padding: 8px 0 !important;
+    white-space: nowrap;
+}
+
+
+.nav-link.active {
+    color: #252525;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+
+.nav-link:hover {
+    color: #006b78;
+}
+
+
+.portal-btn {
+    background-color: #006b78;
+    color: white;
+    text-decoration: none;
+
+    padding: 27px 30px;
+    border-radius: 50px;
+
+    font-size: 18px;
+    white-space: nowrap;
+
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.portal-btn:hover {
+    background-color: #004f59;
+    color: white;
+}
+
+
+.bottom-line {
+    width: 100%;
+    height: 12px;
+    background-color: #006b78;
+    width: 100%;
+    height: 12px;
+    background-color: #006b78;
+    margin: 0;
+    padding: 0;
+
+}
+
+.hero-section {
+    width: 100%;
+    height: 665px;
+    background-image: url(OBMC_HERO_IMAGE.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-logo {
+    width: 330px;
+    height: auto;
+    object-fit: contain;
+}
+
+.sticky-header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1020;
+    background-color: white;
+}
+
+.bottom-design {
+    width: 100%;
+    min-height: 600px;
+    background-image: url("SECOND_SECTION.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.section-logo-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-logo {
+    width: 750px;
+    max-width: 85%;
+    height: auto;
+    object-fit: contain;
+}
+
+.section-text {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #333333;
+    text-align: center;
+}
+
+.section-text p {
+    margin-bottom: 25px;
+}
+
+.academic-programs {
+    width: 100%;
+    min-height: 240px;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.academic-programs h1 {
+    color: #006875;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.programs-section {
+    width: 100%;
+    padding: 30px 35px;
+    background-color: #f9f9f9;
+}
+
+.program-card {
+    background-color: white;
+    height: 100%;
+    min-height: 650px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.program-card img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    margin-bottom: 22px;
+}
+
+.program-card h4 {
+    color: #006875;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.program-card .age {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.inquire-btn {
+    background-color: #006875;
+    color: white;
+    border-radius: 50px;
+    padding: 20px 28px;
+    font-size: 15px;
+    margin-top: auto;
+    margin-bottom: 0;
+    transition: 0.3s;
+}
+
+.inquire-btn:hover {
+    background-color: #004e59;
+    color: white;
+}
+
+.program-card a.inquire-btn {
+    background-color: #006875;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 20px 28px;
+    font-size: 15px;
+    margin-top: auto;
+    margin-bottom: 0;
+    display: inline-block;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .programs-section {
+        padding: 20px;
+    }
+
+    .program-card {
+        min-height: 550px;
+    }
+
+    .program-card img {
+        height: 350px;
+    }
+
+}
+
+.footer-section {
+    width: 100%;
+    min-height: 285px;
+    background-color: white;
+    padding: 35px 4%;
+}
+
+.footer-logo-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    width: 190px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-section h4 {
+    font-size: 23px;
+    font-weight: 600;
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+.footer-links a,
+.footer-contact a {
+    display: block;
+    color: #286b70;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.copyright-footer {
+    width: 100%;
+    min-height: 55px;
+    background-color: #006875;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.copyright-footer p {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+
+    text-align: center;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .footer-section {
+        padding: 35px 25px;
+    }
+    .footer-logo-container {
+        margin-bottom: 35px;
+    }
+    .footer-links,
+    .footer-contact {
+        margin-bottom: 25px;
+    }
+}
+
+.leadership-section {
+    width: 100%;
+    min-height: 250px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.leadership-title {
+    color: #006875;
+    font-size: 95px;
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+.profile-section {
+    width: 100%;
+    padding: 10px 4%;
+}
+
+.profile-image-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.profile-image {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.profile-content {
+    width: 100%;
+    padding: 0 15px;
+}
+
+.profile-content p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.78;
+    letter-spacing: 0.4px;
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 767px) {
+
+    .profile-section {
+        padding: 20px 15px;
+    }
+
+    .profile-image-container {
+        margin-bottom: 25px;
+    }
+
+    .profile-image {
+        max-width: 400px;
+    }
+
+    .profile-content {
+        padding: 0 5px;
+    }
+
+    .profile-content p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+
+}
+
+.profile-divider {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.profile-divider img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    display: block;
+}
+
+.enrollment-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 20px;
+    background-image: url("ENROLL_BG.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.enrollment-header {
+    text-align: center;
+    margin: 0 auto 40px auto;
+    max-width: 900px;
+    color:  #006875;
+}
+
+.enrollment-header h1 {
+    font-size: 46px;
+    font-weight: 700;
+    color:  #006875;
+    margin-bottom: 15px;
+}
+
+.enrollment-header p {
+    font-size: 20px;
+    color: #006875;
+}
+
+.enrollment-form {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.96);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.enrollment-form h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #212529;
+}
+
+.enrollment-form .form-control,
+.enrollment-form .form-select {
+    padding: 10px 14px;
+}
+
+@media (max-width: 767px) {
+
+    .enrollment-section {
+        padding: 40px 15px;
+    }
+
+    .enrollment-header h1 {
+        font-size: 30px;
+    }
+
+    .enrollment-header p {
+        font-size: 15px;
+    }
+
+    .enrollment-form {
+        padding: 22px 18px;
+    }
+
+    .enrollment-form h3 {
+        font-size: 23px;
+    }
+
+}
+
+.enrollment-form .btn {
+    background-color: #006875;
+    border-color: #006875;
+    color: white;
+}
+
+.contact-section {
+    min-height: 100vh;
+    background-image: url("CONTACT_BG.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+}
+
+.contact-section .container {
+    max-width: 1500px;
+}
+
+.contact-box {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.contact-box h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #171717;
+}
+
+.contact-box .form-control,
+.contact-box .form-select {
+    padding: 14px 12px;
+    font-size: 17px;
+    border: 1px solid #d5dce2;
+    border-radius: 8px;
+}
+
+.contact-box textarea {
+    resize: vertical;
+}
+
+.contact-box .btn-dark {
+    padding: 15px;
+    font-size: 18px;
+    background-color: rgb(33, 37, 41);
+    border: none;
+}
+
+.contact-box .btn-dark:hover {
+    background-color: rgb(0, 107, 120);
+}
+
+.contact-info {
+    padding: 35px;
+}
+
+.contact-item {
+    margin-bottom: 22px;
+    font-size: 18px;
+    line-height: 1.65;
+}
+
+.contact-item strong {
+    font-weight: 700;
+}
+
+.contact-item strong {
+    font-weight: 700;
+}
+
+.contact-item p {
+    margin-bottom: 0;
+}
+
+.contact-box .btn-dark {
+    background-color: rgb(0, 107, 120);
+    border-color: rgb(0, 107, 120);
+    color: rgb(255, 255, 255);
+}
+
+.contact-box h2 {
+    color: rgb(0, 107, 120);
+}
+
+.contact-item strong {
+    color: rgb(0, 107, 120);
+}
+
+
+
+@media (max-width: 576px) {
+
+    .contact-section {
+        padding: 25px 15px;
+    }
+
+    .contact-box {
+        padding: 22px;
+    }
+
+    .contact-box h2 {
+        font-size: 26px;
+    }
+
+    .contact-item {
+        font-size: 16px;
+    }
+
+}
